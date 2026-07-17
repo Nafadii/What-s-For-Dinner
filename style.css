@@ -1,0 +1,222 @@
+body {
+  background: linear-gradient(#fff7ed, #fefce8);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.logo-container {
+  background: linear-gradient(135deg, #ff6900, #fb2c36);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 22px;
+}
+.fs-6 {
+  font-size: 0.9rem !important;
+}
+.nav-icon {
+  color: #4a5565;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.nav-icon:hover {
+  color: #ff6900;
+}
+
+.user-avatar {
+  width: 45px;
+  height: 45px;
+  border: 2px solid #ff6900;
+  cursor: pointer;
+}
+.card-left {
+  width: auto;
+  height: 300px;
+}
+
+.text-orange {
+  color: #ff6900 !important;
+}
+
+.bg-light-orange {
+  background-color: #fef9f3 !important;
+}
+
+@media (min-width: 992px) {
+  .image-section {
+    min-height: 550px;
+  }
+}
+
+.icon-btn {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f54a00;
+  background-color: #ffedd4;
+  border: none;
+}
+
+.custom-tabs .nav-link {
+  border-bottom: 2px solid transparent;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.custom-tabs .nav-link.active {
+  border-bottom: 2px solid #ff6900;
+}
+
+.list-number {
+  background-color: #ff6900;
+  color: white;
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.btn-gradient {
+  background: linear-gradient(to right, #ff6900, #fb2c36);
+  color: white;
+  border: none;
+  transition: transform 0.2s ease;
+}
+
+.btn-gradient:hover {
+  color: white;
+  transform: translateY(-2px);
+}
+
+.text-xs {
+  font-size: 0.75rem;
+}
+
+.recipe-card-wrapper {
+  max-width: 1200px;
+  min-height: 650px;
+}
+
+@media (min-width: 992px) {
+  .image-section {
+    min-height: 100%;
+  }
+}
+
+.custom-alert-danger {
+  background-color: #fff0f0;
+  border-left: 4px solid #dc3545;
+  color: #dc3545;
+  padding: 12px 16px;
+  border-radius: 4px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.custom-alert-danger .alert-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.custom-alert-danger .alert-desc {
+  font-size: 0.85rem;
+}
+
+.scroll-area {
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.scroll-area::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scroll-area::-webkit-scrollbar-track {
+  background: #ffe8d6;
+  border-radius: 10px;
+}
+
+.scroll-area::-webkit-scrollbar-thumb {
+  background: #ffb48a;
+  border-radius: 10px;
+}
+
+.scroll-area::-webkit-scrollbar-thumb:hover {
+  background: #ff6900;
+}
+
+.step-number {
+  background-color: #ff6900;
+  color: white;
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.tip-card {
+  background-color: #fffaf0;
+  border-left: 4px solid #ffb067;
+  border-radius: 8px;
+}
+
+.tip-icon {
+  background-color: #ff8c00;
+  color: white;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.nutrition-card {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+}
+
+.icon-calories {
+  background-color: #ffecd6;
+  color: #ff6900;
+}
+.icon-protein {
+  background-color: #e6f0ff;
+  color: #0d6efd;
+}
+.icon-carbs {
+  background-color: #fef5cc;
+  color: #d9a406;
+}
+.icon-fat {
+  background-color: #ffe5e5;
+  color: #dc3545;
+}
+.icon-fiber {
+  background-color: #e5f9e5;
+  color: #198754;
+}
+.icon-sodium {
+  background-color: #fce5f9;
+  color: #d63384;
+}
